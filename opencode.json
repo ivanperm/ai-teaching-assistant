@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "coordinator",
+  "plugins": [
+    "./.opencode/plugins/bounded-subagents"
+  ],
+  "providers": {
+    "openai": {
+      "settings": {
+        "headerTimeout": 60000,
+        "chunkTimeout": 60000,
+        "timeout": 120000
+      }
+    }
+  }
+}

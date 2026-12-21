@@ -1,0 +1,1419 @@
+{
+  "files": {
+    ".opencode/agents/analyst.md": {
+      "body_chars": 3266,
+      "frontmatter": {
+        "name": "analyst",
+        "description": "Анализирует контекст, цели и учебные операции",
+        "mode": "subagent",
+        "steps": 25,
+        "permissions": [
+          {
+            "action": "*",
+            "resource": "*",
+            "effect": "deny"
+          },
+          {
+            "action": "read",
+            "resource": "contexts/TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m03/contrast-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m05/review-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m06/context-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m061/consultation-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m07/competency-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m08/practice-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/base-module.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competencies.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competency-mapping.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/LIBRARY.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/RULES.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/aias.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/alignment.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/assurance.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/bloom.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/icap.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/samr.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/scaffolding.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/tpack.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/unesco.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/CASE-TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S09.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S10.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S11.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S12.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/SOURCES.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/educational-context.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/grad-source.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/intellectual-activity.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/methodical-standard.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/review-rubric.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/teaching-consultation.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M04-WORKFLOWS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/METHODOLOGICAL-RATIONALE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M08.1-CASE-LIFECYCLE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M07-HANDOFF.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09-SKILL-CONTRACTS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09.1-UNCERTAINTY-PROTOCOL.md",
+            "effect": "allow"
+          },
+          {
+            "action": "skill",
+            "resource": "analyze-context",
+            "effect": "allow"
+          },
+          {
+            "action": "skill",
+            "resource": "identify-ai-opportunities",
+            "effect": "allow"
+          }
+        ]
+      }
+    },
+    ".opencode/agents/coordinator.md": {
+      "body_chars": 7652,
+      "frontmatter": {
+        "name": "coordinator",
+        "description": "Методический консультант и координатор трёх специалистов",
+        "mode": "primary",
+        "steps": 30,
+        "permissions": [
+          {
+            "action": "*",
+            "resource": "*",
+            "effect": "deny"
+          },
+          {
+            "action": "read",
+            "resource": "contexts/TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m03/contrast-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m05/review-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m06/context-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m061/consultation-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m07/competency-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m08/practice-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/base-module.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competencies.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competency-mapping.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/LIBRARY.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/RULES.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/aias.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/alignment.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/assurance.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/bloom.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/icap.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/samr.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/scaffolding.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/tpack.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/unesco.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/CASE-TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S09.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S10.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S11.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S12.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/SOURCES.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/educational-context.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/grad-source.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/intellectual-activity.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/methodical-standard.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/review-rubric.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/teaching-consultation.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M04-WORKFLOWS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/METHODOLOGICAL-RATIONALE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M08.1-CASE-LIFECYCLE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M07-HANDOFF.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09-SKILL-CONTRACTS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09.1-UNCERTAINTY-PROTOCOL.md",
+            "effect": "allow"
+          },
+          {
+            "action": "skill",
+            "resource": "clarify-teaching-request",
+            "effect": "allow"
+          },
+          {
+            "action": "subagent",
+            "resource": "analyst",
+            "effect": "allow"
+          },
+          {
+            "action": "subagent",
+            "resource": "designer",
+            "effect": "allow"
+          },
+          {
+            "action": "subagent",
+            "resource": "reviewer",
+            "effect": "allow"
+          }
+        ]
+      }
+    },
+    ".opencode/agents/designer.md": {
+      "body_chars": 3527,
+      "frontmatter": {
+        "name": "designer",
+        "description": "Проектирует учебное задание и оценивание",
+        "mode": "subagent",
+        "steps": 25,
+        "permissions": [
+          {
+            "action": "*",
+            "resource": "*",
+            "effect": "deny"
+          },
+          {
+            "action": "read",
+            "resource": "contexts/TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m03/contrast-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m05/review-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m06/context-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m061/consultation-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m07/competency-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m08/practice-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/base-module.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competencies.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competency-mapping.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/LIBRARY.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/RULES.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/aias.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/alignment.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/assurance.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/bloom.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/icap.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/samr.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/scaffolding.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/tpack.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/unesco.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/CASE-TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S09.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S10.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S11.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S12.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/SOURCES.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/educational-context.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/grad-source.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/intellectual-activity.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/methodical-standard.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/review-rubric.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/teaching-consultation.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M04-WORKFLOWS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/METHODOLOGICAL-RATIONALE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M08.1-CASE-LIFECYCLE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M07-HANDOFF.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09-SKILL-CONTRACTS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09.1-UNCERTAINTY-PROTOCOL.md",
+            "effect": "allow"
+          },
+          {
+            "action": "skill",
+            "resource": "design-learning-task",
+            "effect": "allow"
+          },
+          {
+            "action": "skill",
+            "resource": "design-assessment",
+            "effect": "allow"
+          }
+        ]
+      }
+    },
+    ".opencode/agents/reviewer.md": {
+      "body_chars": 3490,
+      "frontmatter": {
+        "name": "reviewer",
+        "description": "Независимый методический эксперт задания",
+        "mode": "subagent",
+        "steps": 25,
+        "permissions": [
+          {
+            "action": "*",
+            "resource": "*",
+            "effect": "deny"
+          },
+          {
+            "action": "read",
+            "resource": "contexts/TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m03/contrast-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m05/review-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m06/context-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m061/consultation-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m07/competency-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "examples/m08/practice-cases.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/base-module.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competencies.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/curriculum/competency-mapping.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/LIBRARY.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/RULES.json",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/aias.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/alignment.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/assurance.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/bloom.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/icap.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/samr.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/scaffolding.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/tpack.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/methodology/unesco.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/CASE-TEMPLATE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/practices/P08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S05.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S06.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S07.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S08.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S09.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S10.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S11.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/S12.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/SOURCES.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T01.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T02.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T03.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/scenarios/T04.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/educational-context.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/grad-source.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/intellectual-activity.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/methodical-standard.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/review-rubric.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/standards/teaching-consultation.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "knowledge/INDEX.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M04-WORKFLOWS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/METHODOLOGICAL-RATIONALE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M08.1-CASE-LIFECYCLE.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M07-HANDOFF.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09-SKILL-CONTRACTS.md",
+            "effect": "allow"
+          },
+          {
+            "action": "read",
+            "resource": "docs/M09.1-UNCERTAINTY-PROTOCOL.md",
+            "effect": "allow"
+          },
+          {
+            "action": "skill",
+            "resource": "review-learning-task",
+            "effect": "allow"
+          }
+        ]
+      }
+    },
+    ".opencode/skills/analyze-context/SKILL.md": {
+      "body_chars": 3238,
+      "frontmatter": {
+        "name": "analyze-context",
+        "description": "Анализирует контекст и учебные операции"
+      }
+    },
+    ".opencode/skills/clarify-teaching-request/SKILL.md": {
+      "body_chars": 3148,
+      "frontmatter": {
+        "name": "clarify-teaching-request",
+        "description": "Уточняет запрос преподавателя и готовность к маршруту"
+      }
+    },
+    ".opencode/skills/design-assessment/SKILL.md": {
+      "body_chars": 3168,
+      "frontmatter": {
+        "name": "design-assessment",
+        "description": "Проектирует оценивание результата обучения"
+      }
+    },
+    ".opencode/skills/design-learning-task/SKILL.md": {
+      "body_chars": 3562,
+      "frontmatter": {
+        "name": "design-learning-task",
+        "description": "Проектирует учебную задачу и распределение действий"
+      }
+    },
+    ".opencode/skills/identify-ai-opportunities/SKILL.md": {
+      "body_chars": 3162,
+      "frontmatter": {
+        "name": "identify-ai-opportunities",
+        "description": "Ищет обоснованные возможности использования ИИ"
+      }
+    },
+    ".opencode/skills/review-learning-task/SKILL.md": {
+      "body_chars": 3611,
+      "frontmatter": {
+        "name": "review-learning-task",
+        "description": "Независимо проверяет задание по методической рубрике"
+      }
+    }
+  },
+  "technical_files": {
+    "opencode.json": "8e0d115d1b5d31d892a8861271e9ffa7b0f751b4059a332571eba5c9eef64a09",
+    ".opencode/plugins/bounded-subagents/server.js": "cc79c01f72578f0928430d0ac4c5a8940d4da8e241e0033290e286b48be2b052"
+  }
+}
